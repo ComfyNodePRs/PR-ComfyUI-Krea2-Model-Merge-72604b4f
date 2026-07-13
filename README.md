@@ -63,6 +63,18 @@ ComfyUI/custom_nodes/ComfyUI-Krea2-Model-Merge/
 
 配置後、ComfyUIを完全に再起動してください。
 
+## ライセンス
+
+本ソフトウェアは **MIT License** で公開しています。
+
+- 商用利用、私的利用、改変、再配布、サブライセンスが可能です。
+- 再配布または派生物へ組み込む場合は、著作権表示とMIT Licenseの全文を残してください。
+- 本ソフトウェアは無保証で提供されます。利用によって生じた損害について、作者は責任を負いません。
+
+Copyright (c) 2026 syuji ishimizu
+
+詳細は[`LICENSE`](LICENSE)および[`DISCLAIMER.md`](DISCLAIMER.md)を参照してください。
+
 ## 注意
 
 - 2モデルの構造とテンソル形状が一致している必要があります。
