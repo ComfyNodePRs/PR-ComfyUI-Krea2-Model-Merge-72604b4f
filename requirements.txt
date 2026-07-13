@@ -1,0 +1,1 @@
+# No additional packages. ComfyUI already provides torch and safetensors.
